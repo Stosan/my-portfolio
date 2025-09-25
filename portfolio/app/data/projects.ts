@@ -38,6 +38,61 @@ Architected and deployed Snapshot AI, an enterprise Document Intelligence platfo
       tags: ["Python","RAG", "LangGraph", "LangChain", "LLMOps", "System Design",],
     },
     {
+      id: "claim-ai",
+      title: "Multi-Agent AI - Claims Orchestration & Risk Analysis System",
+      description:
+        "A multi-agent collaboration claims processing platform where specialized agents coordinate end-to-end workflows from guided intake to document verification, fraud detection, adjudication, and settlement with ML-powered risk scoring prediction models (driver, vehicle, location) estimating the risk of claims and settlement amount based on the policyholder's profile and the claim's details.",
+      longDescription: `
+      I built multi-agent collaboration claims processing platform, a next-generation multi-agent claims management system that transforms the insurance claims lifecycle into a coordinated, intelligent workflow. Unlike traditional single-process platforms, MasteryHive leverages specialized AI agents that collaborate across tasks — from intake, validation, and fraud analysis to compliance checks, adjudication, and settlement.
+
+Each agent is designed for a specific responsibility:
+
+Intake Agent guides policyholders through structured claim submissions.
+
+Document Verification Agent cross-checks completeness and accuracy of uploads.
+
+Fraud Detection Agent flags anomalies and high-risk patterns.
+
+Adjudication Agent validates claims against policy terms.
+
+Settlement Agent calculates and disburses payments.
+
+A key innovation is the integration of ML-driven risk models that predict driver, vehicle, and location-based risks. These models go beyond generic fraud detection by leveraging vehicle license plate recognition:
+
+Multiple-Policy Fraud Detection – by linking a single plate across different policies and insurers, the system identifies attempts to file overlapping or duplicate claims.
+
+Pre-Loss Damage Fraud Prevention – by analyzing historical claim data and prior inspections tied to the same plate, the system flags claims where damage clearly predates the reported loss event.
+
+These intelligence layers are combined with human-in-the-loop workflows, enabling investigators and adjusters to resolve complex edge cases with rich supporting evidence.
+
+By combining multi-agent orchestration, ML-powered fraud intelligence, and predictive risk scoring, MasteryHive delivers:
+
+Faster, fairer settlements
+
+Fraud prevention that adapts in real time
+
+Improved underwriting and policy compliance
+
+Transparent, guided experiences for policyholders.
+      `,
+      image: "/claim_multiagent.png",
+      tags: [  "Insurance Tech",
+        "Multi-Agent Systems",
+        "Claims Management",
+        "Machine Learning",
+        "Fraud Detection",
+        "Risk Prediction",
+        "Driver Risk Modeling",
+        "Vehicle Risk Modeling",
+        "Location Risk Modeling",
+        "Workflow Automation",
+        "Policy Adjudication",
+        "Settlement Systems",
+        "FinTech AI",
+        "Human-in-the-Loop AI",
+        "Predictive Analytics"],
+    },
+    {
       id: "audracle",
       title: "Audracle | Real-Time AI Audio Recognition Engine",
       description:

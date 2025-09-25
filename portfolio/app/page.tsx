@@ -9,7 +9,7 @@ import Header from "./components/header";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#eaecee] relative overflow-hidden font-figtree tracking-tighter">
+    <div className="min-h-screen bg-[#eaecee] relative overflow-hidden font-figtree tracking-tighter md:flex md:flex-row md:justify-center md:items-center md:px-8">
       {/* Background decorative elements */}
       <div className="absolute top-20 right-20 w-32 h-32 bg-white rounded-full opacity-50 blur-sm"></div>
       <div className="absolute top-40 right-80 w-16 h-16 bg-gray-300 rounded-lg opacity-60"></div>
@@ -21,9 +21,9 @@ export default function Home() {
 <Header highlight={false}/>
         {/* Main content */}
         <div className="max-w-6xl border-l-2 border-dashed border-[#dddddd] px-28">
-          <div className="max-w-7xl border-l-2 border-b-2 border-dashed border-[#dddddd] pr-28 pl-0">
+          <div className="max-w-7xl border-l-2 border-b-2 border-dashed border-[#dddddd] md:pr-28 pl-0">
             <div className="text-center pt-36">
-              <div className="pl-12">
+              <div className="pl-18 md:pl-12 px-12 md:px-0">
                 <div className="mb-4">
                   <Image
                     src="/sa.jpeg"
