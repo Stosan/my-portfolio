@@ -3,6 +3,9 @@ import Link from "next/link";
 import ProjectsSection from "./components/projects";
 import ExperienceSection from "./components/experience";
 import TechStackSection from "./components/techstack";
+import TestimonialsSection from "./components/testimonial";
+import ContactSection from "./components/footer";
+import Header from "./components/header";
 
 export default function Home() {
   return (
@@ -14,55 +17,8 @@ export default function Home() {
 
       {/* Main content container */}
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-8">
-        <div className="fixed top-0 left-0 w-full h-16 bg-[#eaeceeee] z-[9] blur-xs">
-          {" "}
-        </div>
-        {/* Navigation */}
-        <nav className="fixed top-4 bg-white rounded-full px-6 py-4 shadow-sm shadow-[#ebedef]/5 z-[9]">
-          <ul className="flex items-center space-x-6 text-sm">
-            <li>
-              <a
-                href="#"
-                className="text-[#363b45] text-sm md:text-md lg:text-lg font-bold hover:text-[#707482] transition-colors"
-              >
-                SamAyo.
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="text-[#898d95] font-semibold text-sm md:text-md lg:text-lg hover:text-[#363b45] transition-colors"
-              >
-                Craft
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="text-[#898d95] font-semibold text-sm md:text-md lg:text-lg hover:text-[#363b45] transition-colors"
-              >
-                Experience
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="text-[#898d95] font-semibold text-sm md:text-md lg:text-lg hover:text-[#363b45] transition-colors"
-              >
-                About
-              </a>
-            </li>
-            <li>
-              <a
-                href="#"
-                className="text-[#898d95] font-semibold text-sm md:text-md lg:text-lg hover:text-[#363b45] transition-colors"
-              >
-                Contact
-              </a>
-            </li>
-          </ul>
-        </nav>
-
+       
+<Header highlight={false}/>
         {/* Main content */}
         <div className="max-w-6xl border-l-2 border-dashed border-[#dddddd] px-28">
           <div className="max-w-7xl border-l-2 border-b-2 border-dashed border-[#dddddd] pr-28 pl-0">
@@ -115,7 +71,7 @@ export default function Home() {
                 </div>
 
                 {/* Social links */}
-                <div className="flex items-center justify-left space-x-8 font-semibold text-[#8d8e92] text-lg md:text-xl lg:text-2xl">
+                <div id="craft"  className="flex items-center justify-left space-x-8 font-semibold text-[#8d8e92] text-lg md:text-xl lg:text-2xl">
                   <Link
                     target="_blank"
                     href="https://www.linkedin.com/in/sam-ayo"
@@ -141,7 +97,6 @@ export default function Home() {
               </div>
 
               {/* My Craft section */}
-              {/* Section Header */}
               <div className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
                 <div className="pl-12">
                   <div className="text-[#363b45] text-left text-sm tracking-wider mb-4 uppercase">
@@ -161,7 +116,7 @@ export default function Home() {
                 <ProjectsSection />
               </div>
 
-              <div className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
+              <div id="experience" className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
               <div className="pl-12">
                 <div className="text-[#363b45] text-left text-sm tracking-wider mb-4 uppercase">
                   Where I have put in value recently{" "}
@@ -200,6 +155,24 @@ export default function Home() {
               <div className="pl-12">
                 <TechStackSection />
               </div>  
+              <div className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
+              <div className="pl-12">
+             
+                
+                </div>
+              </div>
+              <div className="pl-12">
+                <TestimonialsSection />
+              </div> 
+              <div id="contact" className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
+              <div className="pl-12">
+             
+                
+                </div>
+              </div>
+              <div className="pl-12">
+                <ContactSection />
+              </div> 
             </div>
           </div>
         </div>
