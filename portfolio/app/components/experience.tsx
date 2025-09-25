@@ -55,8 +55,8 @@ const ExperienceSection = () => {
                   <div className="text-[#898d95] text-sm font-medium mb-2 tracking-wider text-left">
                     {exp.period}
                   </div>
-                  <div className="flex flex-col lg:flex-row lg:items-left gap-2 lg:gap-2">
-                    <h4 className="text-md lg:text-lg font-bold text-[#463b45]">
+                  <div className="flex flex-row lg:items-left gap-2 lg:gap-2">
+                    <h4 className="text-md lg:text-lg font-bold text-[#463b45] text-left">
                       {exp.title}
                     </h4>
                     <div className="flex items-center gap-2">

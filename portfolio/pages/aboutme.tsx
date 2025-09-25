@@ -16,11 +16,11 @@ export default function About() {
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-8">
         <Header highlight={true} />
         {/* Main content */}
-        <div className="max-w-6xl border-l-2 border-dashed border-[#dddddd] px-28">
-          <div className="max-w-7xl border-l-2 border-b-2 border-dashed border-[#dddddd] pr-28 pl-0">
+        <div className="max-w-6xl border-l-2 border-dashed border-[#dddddd] px-1 lg:px-28">
+          <div className="max-w-7xl border-l-2 border-b-2 border-dashed border-[#dddddd] pr-6 lg:pr-28 pl-0">
             <div className="text-center pt-36">
               <section className="flex items-center text-left">
-                <div className="max-w-4xl mx-auto pl-24">
+                <div className="max-w-4xl mx-auto pl-12 lg:pl-24">
                   <h1 className="text-7xl font-extrabold text-[#363b45]">
                     Samuel
                   </h1>
@@ -60,7 +60,7 @@ Invited speaker at the Nigeria Computer Society and the Microsoft Student Learn 
            
                 <div className="flex items-center justify-between">
                   <h4 className="text-md md:text-md lg:text-lg text-[#898d95]">
-                    My recent experience
+                  My strongest trait is in translating business value into intelligent systems 🤖 that inturn drives measurable impact. I combine business vision, technical mastery, and leadership clarity to design multi-agent platforms that streamline operations, prevent fraud, and drive measurable impact. From orchestrating AI agents, predictive risk models, and scalable backends 🛠️ to aligning teams around innovation and customer value 🎯, I unify complexity into one seamless, intelligent ecosystem ⚡.
                   </h4>
                   <div className="relative mr-50">
                       <div className="absolute -bottom-[12px] -left-[222px] bg-[#707484] rounded-full h-[6px] w-[6px]"></div>

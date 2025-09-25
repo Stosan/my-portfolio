@@ -10,7 +10,7 @@ const TechStackSection = () => {
       { name: "C++", image: "https://github.com/Stosan/profile_icon/blob/main/programming/cpp.png?raw=true", alt: "C++" },
       { name: "Golang", image: "https://github.com/Stosan/profile_icon/blob/main/programming/golang.png?raw=true", alt: "Golang" },
       { name: "TypeScript", image: "https://github.com/Stosan/profile_icon/blob/main/programming/typescript.png?raw=true", alt: "TypeScript" },
-      { name: "Node.js", image: "https://github.com/Stosan/profile_icon/blob/main/programming/node.png?raw=true", alt: "Node.js" },
+
     
       // AI / ML Frameworks
       { name: "PyTorch", image: "https://github.com/Stosan/profile_icon/blob/main/AI/pytorch.png?raw=true", alt: "PyTorch" },
@@ -19,7 +19,7 @@ const TechStackSection = () => {
       { name: "Hugging Face", image: "https://github.com/Stosan/profile_icon/blob/main/AI/huggingface.png?raw=true", alt: "Hugging Face" },
       { name: "LangChain", image: "https://github.com/Stosan/profile_icon/blob/main/AI/langchain.png?raw=true", alt: "LangChain" },
       { name: "LangGraph", image: "https://github.com/Stosan/profile_icon/blob/main/AI/langgraph.png?raw=true", alt: "LangGraph" },
-      { name: "FastAPI", image: "https://github.com/Stosan/profile_icon/blob/main/frameworks/fastapi.png?raw=true", alt: "FastAPI" },
+
     
       // Data & Infrastructure
       { name: "Pandas", image: "https://github.com/Stosan/profile_icon/blob/main/data/pandas.png?raw=true", alt: "Pandas" },
@@ -46,7 +46,9 @@ const TechStackSection = () => {
     ,
     // Bottom row
     [
-      { name: "Nextjs", image: "https://github.com/Stosan/profile_icon/blob/main/next.png?raw=true", alt: "Nextjs" }
+      { name: "FastAPI", image: "https://github.com/Stosan/profile_icon/blob/main/frameworks/fastapi.png?raw=true", alt: "FastAPI" },
+      { name: "Nextjs", image: "https://github.com/Stosan/profile_icon/blob/main/next.png?raw=true", alt: "Nextjs" },
+      { name: "Node.js", image: "https://github.com/Stosan/profile_icon/blob/main/programming/node.png?raw=true", alt: "Node.js" },
     ]
   ];
 

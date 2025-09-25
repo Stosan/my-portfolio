@@ -112,7 +112,7 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <div className="pl-12">
+              <div className="pl-12 pr-12 lg:pr-1">
                 <ProjectsSection />
               </div>
 
@@ -133,7 +133,7 @@ export default function Home() {
              
                 </div>
               </div>
-              <div className="pl-12">
+              <div className="pl-12 pr-12 lg:pr-1">
                 <ExperienceSection />
               </div>
               <div className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
@@ -152,7 +152,7 @@ export default function Home() {
                 </div>
                 </div>
               </div>
-              <div className="pl-12">
+              <div className="pl-12 pr-12 lg:pr-1">
                 <TechStackSection />
               </div>  
               <div className=" border-t-2 border-b-2 border-dashed border-[#dddddd] py-6 mb-6 mt-12 ">
